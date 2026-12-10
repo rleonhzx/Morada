@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Morada</title>
+  <link rel="icon" type="image/png" href="images/logo-morada.png">
+  <meta name="description" content="Morada Arquitetura e Interiores: projetos, reformas e interiores em Natal, RN.">
+  <meta name="theme-color" content="#605734">
+
+  <!-- Fonte (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+
+  <!-- CSS: toda a aparência do site -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- JavaScript: o carrossel de fotos -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Faixa verde com logo e nome -->
+  <div class="hero">
+    <div class="in">
+      <img src="images/logo-morada.png" alt="Logo da Morada" width="376" height="476">
+      <div>
+        <h1><span>Morada</span>Arquitetura e Interiores</h1>
+        <p>Projetos, reformas e interiores</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Menu -->
+  <header class="bar">
+    <nav class="menu" aria-label="Seções do site">
+      <a href="#sobre">Quem somos</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Quem somos -->
+    <section id="sobre">
+      <div class="about">
+        <img class="arch" src="images/monalisa.jpeg" alt="Monalisa Miranda" width="560" height="750" loading="lazy">
+        <div>
+          <h2>Quem somos</h2>
+          <p>A Morada nasce da ideia de que cada espaço deve ter a identidade de quem vive nele. Por isso, projetamos ambientes que unem funcionalidade, conforto e estética, sempre respeitando a essência de cada lugar e de cada pessoa.</p>
+          <p>Desenvolvemos projetos com um olhar atento aos detalhes, às necessidades de quem mora e às possibilidades de cada espaço.</p>
+          <a class="btn" href="https://wa.me/5584991455695?text=Ol%C3%A1%2C%20Monalisa%21%20Vi%20o%20site%20da%20Morada%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Conversar no WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projetos (carrossel) -->
+    <section id="projetos">
+      <h2>Projetos</h2>
+      <h3 class="project-type">Banheiro</h3>
+      <p class="cap">Banheiro: madeira clara, pedra bege e uma luz quente que convida a ficar.</p>
+
+      <div class="car" id="car" role="region" aria-label="Fotos do projeto de banheiro" tabindex="0">
+        <div><img src="images/banheiro-1-geral.jpg" alt="Banheiro completo, com bancada de pedra bege, armário de madeira, espelho orgânico e luz quente" width="1500" height="1168"></div>
+        <div><img src="images/banheiro-2-bancada.jpg" alt="Bancada com cuba, torneira cromada e espelho em formato de gota" width="1100" height="1184" loading="lazy"></div>
+        <div><img src="images/banheiro-3-box.jpg" alt="Box com revestimento de pedra e nicho iluminado" width="1100" height="1069" loading="lazy"></div>
+        <div><img src="images/banheiro-4-prateleira.jpg" alt="Prateleira de pedra com aromatizador e plantas sob a luz da janela" width="1100" height="1093" loading="lazy"></div>
+      </div>
+
+      <div class="ctl">
+        <button type="button" data-d="-1" aria-label="Foto anterior">&larr;</button>
+        <span class="car-counter" aria-live="polite">1 / 4</span>
+        <button type="button" data-d="1" aria-label="Próxima foto">&rarr;</button>
+      </div>
+
+      <h3 class="project-type">Projeto arquitetônico</h3>
+      <p class="cap">Planta baixa, cortes e fachadas</p>
+
+      <div class="car" id="car-sala" role="region" aria-label="Imagens temporárias para sala de estar" tabindex="0">
+        <div><img src="images/banheiro-1-geral.jpg" alt="Imagem temporária do banheiro; será substituída por uma foto da sala de estar" width="1500" height="1168"></div>
+        <div><img src="images/banheiro-2-bancada.jpg" alt="Imagem temporária do banheiro; será substituída por uma foto da sala de estar" width="1100" height="1184" loading="lazy"></div>
+        <div><img src="images/banheiro-3-box.jpg" alt="Imagem temporária do banheiro; será substituída por uma foto da sala de estar" width="1100" height="1069" loading="lazy"></div>
+        <div><img src="images/banheiro-4-prateleira.jpg" alt="Imagem temporária do banheiro; será substituída por uma foto da sala de estar" width="1100" height="1093" loading="lazy"></div>
+      </div>
+
+      <div class="ctl">
+        <button type="button" data-d="-1" aria-label="Foto anterior">&larr;</button>
+        <span class="car-counter" aria-live="polite">1 / 4</span>
+        <button type="button" data-d="1" aria-label="Próxima foto">&rarr;</button>
+      </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos">
+      <h2>Serviços</h2>
+      <div class="srv">
+        <div><h3>Projeto arquitetônico</h3><p>Da primeira ideia à planta, pensando no jeito como a sua família vive.</p></div>
+        <div><h3>Planejados</h3><p>sei n ela n disse</p></div>
+        <div><h3>Interiores</h3><p>Luz, cor e materiais que fazem cada cômodo acolher.</p></div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contact">
+      <h2>Vamos conversar?</h2>
+      <a class="btn" href="https://wa.me/5584991455695?text=Ol%C3%A1%2C%20Monalisa%21%20Vi%20o%20site%20da%20Morada%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      <a class="btn" href="https://www.instagram.com/monalisa.arq_" target="_blank" rel="noopener">Ver o Instagram</a>
+    </section>
+  </main>
+
+  <footer>Morada Arquitetura e Interiores &middot; Natal, RN</footer>
+
+  <!-- Botão flutuante do WhatsApp -->
+  <a class="wa" href="https://wa.me/5584991455695?text=Ol%C3%A1%2C%20Monalisa%21%20Vi%20o%20site%20da%20Morada%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">WhatsApp</a>
+
+</body>
+</html>

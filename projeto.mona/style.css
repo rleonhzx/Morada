@@ -1,0 +1,369 @@
+/* ==========================================================
+   Morada Arquitetura e Interiores
+   Para trocar as cores do site, mude só as variáveis abaixo.
+   ========================================================== */
+
+:root {
+  --paper: #fff;            /* base do papel (não precisa mudar) */
+  --sand: #EBE2D2;          /* bege areia do fundo e das letras sobre o verde */
+  --ink: #34371F;           /* cor dos títulos e textos */
+  --olive: #605734;         /* verde oliva: botões, faixa e legendas */
+  --muted: #605734;         /* legendas (verde oliva) */
+  --line: rgba(88, 84, 48, .45);
+  --on-olive: #F4EEE2;      /* letras sobre o verde */
+  --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --max: 1100px;            /* largura máxima do conteúdo */
+  color-scheme: light;
+  box-sizing: border-box;
+  /* respeita o "notch" e a barra inferior dos celulares */
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 12px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(18px, 0.9vw + 15px, 22px);
+  line-height: 1.55;
+  background-color: var(--paper);
+  background-image: url("images/papel-reciclado.jpg");
+  background-size: 820px;
+  background-blend-mode: multiply;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.car img {
+  cursor: zoom-in;
+  transition: transform .18s ease;
+}
+.car img.image-hover-hovered {
+  position: relative;
+  z-index: 6;
+  transform: scale(1.04);
+}
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--olive); outline-offset: 3px; }
+
+h2 {
+  font-weight: 400;
+  font-size: clamp(1.9rem, 5vw, 2.7rem);
+  line-height: 1.15;
+  margin: 0 0 14px;
+}
+
+section {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: clamp(56px, 9vw, 90px) clamp(16px, 4vw, 32px) 0;
+}
+
+/* ---------- Faixa verde (logo + nome) ---------- */
+.hero {
+  background: var(--olive);
+  color: var(--sand);
+  padding: clamp(26px, 5vw, 48px) clamp(16px, 4vw, 32px);
+}
+.hero .in {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 4vw, 32px);
+}
+.hero img {
+  height: clamp(84px, 22vw, 150px);
+  width: auto;
+  flex: none;
+}
+.hero h1 {
+  margin: 0;
+  font-weight: 500;
+  line-height: 1.1;
+  font-size: clamp(1.1rem, 4.4vw, 2rem);
+  letter-spacing: .04em;
+}
+.hero h1 span {
+  display: block;
+  font-size: clamp(2.3rem, 10vw, 4.6rem);
+  letter-spacing: .02em;
+  line-height: 1;
+}
+.hero p {
+  margin: 10px 0 0;
+  font-size: clamp(1rem, 3.2vw, 1.25rem);
+  font-style: italic;
+  opacity: .92;
+}
+
+/* ---------- Menu (botões abaixo da faixa) ---------- */
+.bar {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 16px;
+}
+.menu {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  gap: clamp(6px, 2vw, 14px);
+}
+.menu a {
+  flex: 0 1 auto;
+  white-space: nowrap;
+  text-align: center;
+  text-decoration: none;
+  padding: 6px clamp(8px, 2.6vw, 22px);
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--olive);
+  border-radius: 999px;
+  font-size: clamp(.8rem, 3.4vw, 1.05rem);
+  color: var(--olive);
+}
+.menu a:hover { background: var(--olive); color: var(--on-olive); }
+
+/* ---------- Quem somos ---------- */
+.about {
+  display: grid;
+  gap: 34px;
+  align-items: center;
+  justify-items: center;
+  text-align: center;
+}
+.arch {
+  width: min(290px, 72vw);
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: 50% 12%;
+  border-radius: 999px 999px 6px 6px;
+}
+.about p { margin: 0 0 12px; max-width: 42ch; }
+
+/* ---------- Botões ---------- */
+.btn {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 12px 28px;
+  border: 1px solid var(--olive);
+  border-radius: 999px;
+  background: var(--olive);
+  color: var(--on-olive);
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.btn:hover { opacity: .9; }
+
+/* ---------- Projetos: legenda e carrossel ---------- */
+.project-type {
+  margin: 30px 0 0;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+.cap { margin: 0 0 22px; color: var(--muted); font-style: italic; }
+
+.car {
+  --car-slide-height: clamp(180px, 42.5vw, 420px);
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.car::-webkit-scrollbar { display: none; }
+.car > * {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: max-content;
+  height: var(--car-slide-height);
+  scroll-snap-align: start;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.car img {
+  width: auto;
+  height: 100%;
+  max-width: 80vw;
+  object-fit: contain;
+  border-radius: 3px;
+}
+
+.ctl {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 16px;
+  color: var(--olive);
+}
+.ctl button {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--olive);
+  background: transparent;
+  color: var(--olive);
+  font: inherit;
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.ctl button:hover { background: var(--olive); color: var(--on-olive); }
+
+/* ---------- Serviços ---------- */
+.srv { display: grid; gap: 30px; grid-template-columns: 1fr; }
+.srv div { border-top: 1px solid var(--line); padding-top: 16px; }
+.srv h3 { margin: 0 0 6px; font-weight: 500; font-size: 1.45rem; }
+.srv p { margin: 0; color: var(--muted); }
+
+/* ---------- Contato ---------- */
+.contact { text-align: center; padding-bottom: 40px; }
+.contact .btn { margin: 14px 6px 0; padding: 14px 32px; }
+
+footer {
+  text-align: center;
+  padding: 0 20px 96px;
+  color: var(--muted);
+  font-size: .95rem;
+}
+
+/* ---------- Botão flutuante do WhatsApp ---------- */
+.wa {
+  position: fixed;
+  right: 18px;
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: var(--olive);
+  color: var(--on-olive);
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .25);
+  z-index: 5;
+}
+
+.image-hover-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  grid-template-columns: clamp(36px, 4vw, 48px) minmax(0, 1fr) clamp(36px, 4vw, 48px);
+  align-items: center;
+  justify-items: center;
+  gap: clamp(4px, 2vw, 24px);
+  padding: 24px clamp(8px, 4vw, 48px);
+  background: rgba(0, 0, 0, .86);
+  -webkit-backdrop-filter: blur(7px);
+  backdrop-filter: blur(7px);
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+  transition: opacity .2s ease, visibility 0s linear .2s;
+}
+.image-hover-backdrop.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  visibility: visible;
+  transition-delay: 0s;
+}
+.image-hover-preview {
+  grid-column: 2;
+  grid-row: 1;
+  width: auto;
+  height: auto;
+  max-width: min(64vw, 850px);
+  max-height: 70vh;
+  object-fit: contain;
+  border-radius: 4px;
+  cursor: default;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .45);
+  transform: scale(.94);
+  transition: transform .2s ease;
+}
+.image-hover-backdrop.is-visible .image-hover-preview { transform: scale(1); }
+.image-hover-arrow {
+  z-index: 1;
+  width: clamp(36px, 4vw, 48px);
+  height: clamp(36px, 4vw, 48px);
+  border: 1px solid rgba(255, 255, 255, .7);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .12);
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+  transition: background-color .15s ease;
+  display: grid;
+  place-items: center;
+}
+.image-hover-arrow::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+}
+.image-hover-previous::before { transform: rotate(135deg); }
+.image-hover-next::before { transform: rotate(-45deg); }
+.image-hover-arrow:hover,
+.image-hover-arrow:focus-visible { background: rgba(255, 255, 255, .3); }
+.image-hover-previous { grid-column: 1; grid-row: 1; }
+.image-hover-next { grid-column: 3; grid-row: 1; }
+.car img.image-hover-source { opacity: 0; }
+
+/* ==========================================================
+   RESPONSIVO: celulares pequenos, tablets, notebooks e telas grandes
+   ========================================================== */
+
+/* Celulares bem pequenos */
+@media (max-width: 340px) {
+  .menu { flex-wrap: wrap; }
+  .hero .in { gap: 12px; }
+}
+
+/* Celular na horizontal (pouca altura) */
+@media (max-height: 480px) and (orientation: landscape) {
+  .wa { padding: 8px 16px; bottom: 10px; }
+}
+
+/* Tablets e telas maiores */
+@media (min-width: 760px) {
+  .about {
+    grid-template-columns: auto 1fr;
+    justify-items: start;
+    text-align: left;
+    gap: 72px;
+  }
+  .srv { grid-template-columns: repeat(3, 1fr); gap: 36px; }
+}
+
+/* Notebooks e monitores */
+@media (min-width: 1100px) {
+  .contact .btn { font-size: 1.2rem; }
+}
+
+/* Quem prefere menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .image-hover-backdrop,
+  .image-hover-preview,
+  .image-hover-arrow,
+  img { transition: none; }
+}
