@@ -231,8 +231,7 @@ section {
 /* ---------- Serviços ---------- */
 .srv { display: grid; gap: 30px; grid-template-columns: 1fr; }
 .srv div { border-top: 1px solid var(--line); padding-top: 16px; }
-.srv h3 { margin: 0 0 6px; font-weight: 500; font-size: 1.45rem; }
-.srv p { margin: 0; color: var(--muted); }
+.srv h3 { margin: 0; font-weight: 500; font-size: 1.45rem; }
 
 /* ---------- Contato ---------- */
 .contact { text-align: center; padding-bottom: 40px; }
@@ -248,7 +247,7 @@ footer {
 /* ---------- Botão flutuante do WhatsApp ---------- */
 .wa {
   position: fixed;
-  right: 18px;
+  left: 18px;
   bottom: calc(18px + env(safe-area-inset-bottom, 0px));
   padding: 12px 20px;
   border-radius: 999px;
@@ -257,7 +256,7 @@ footer {
   text-decoration: none;
   font-weight: 600;
   box-shadow: 0 4px 14px rgba(0, 0, 0, .25);
-  z-index: 5;
+  z-index: 7;
 }
 
 .image-hover-backdrop {
