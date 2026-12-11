@@ -161,13 +161,17 @@ section {
   padding: 12px 28px;
   border: 1px solid var(--olive);
   border-radius: 999px;
-  background: var(--olive);
-  color: var(--on-olive);
+  background: transparent;
+  color: var(--olive);
   text-decoration: none;
   font-size: 1.1rem;
   font-weight: 600;
 }
 .btn:hover { opacity: .9; }
+.about .btn {
+  background: var(--olive);
+  color: #fff;
+}
 
 /* ---------- Projetos: legenda e carrossel ---------- */
 .project-type {
@@ -205,6 +209,18 @@ section {
   object-fit: contain;
   border-radius: 3px;
 }
+.car > .carousel-placeholder {
+  width: min(80vw, 520px);
+  padding: 24px;
+  background: transparent;
+  color: var(--olive);
+  text-align: center;
+  font-size: clamp(1.35rem, 4vw, 2rem);
+  font-style: italic;
+}
+#car-sala > div:not(:first-child) img { max-width: 100vw; }
+#car-sala > div:first-child img { height: min(100%, 29vw); }
+#car-novos-projetos { margin-top: 22px; }
 
 .ctl {
   display: flex;
@@ -235,7 +251,12 @@ section {
 
 /* ---------- Contato ---------- */
 .contact { text-align: center; padding-bottom: 40px; }
-.contact .btn { margin: 14px 6px 0; padding: 14px 32px; }
+.contact .btn {
+  margin: 14px 6px 0;
+  padding: 14px 32px;
+  background: var(--olive);
+  color: #fff;
+}
 
 footer {
   text-align: center;
